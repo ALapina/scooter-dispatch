@@ -1,0 +1,38 @@
+{
+  "outputStyle": "code-mentor:mentor",
+  "permissions": {
+    "deny": [
+      "Edit(/apps/rides/src/**)",
+      "Edit(/apps/rides/test/**)",
+      "Edit(/apps/rides/tests/**)",
+      "Edit(/apps/rides/migrations/**)",
+      "Edit(/apps/geo-search/src/**)",
+      "Edit(/apps/geo-search/test/**)",
+      "Edit(/apps/geo-search/tests/**)",
+      "Edit(/apps/geo-search/migrations/**)",
+      "Edit(/packages/contracts/src/**)",
+      "Edit(/packages/contracts/test/**)",
+      "Edit(/packages/contracts/tests/**)",
+      "Edit(/packages/contracts/migrations/**)",
+      "Edit(/packages/platform/src/**)",
+      "Edit(/packages/platform/test/**)",
+      "Edit(/packages/platform/tests/**)",
+      "Edit(/packages/platform/migrations/**)",
+      "Edit(/apps/web/src/**)",
+      "Edit(/apps/web/app/**)",
+      "Edit(/apps/web/tests/**)",
+      "Edit(/apps/web/e2e/**)",
+      "Edit(/compose.yaml)",
+      "Edit(/compose.yml)",
+      "Edit(/docker-compose.yaml)",
+      "Edit(/docker-compose.yml)",
+      "Edit(/infra/**)",
+      "Edit(/.github/workflows/**)",
+      "Edit(/DESIGN.md)",
+      "Edit(/docs/adr/**)",
+      "Edit(/README.md)",
+      "Edit(/LEARNING.md)",
+      "Edit(/scripts/**)"
+    ]
+  }
+}
